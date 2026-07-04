@@ -1,0 +1,66 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+
+# Visual Studio / MSBuild
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.binlog
+*.Build.CppClean.log
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# VS Code local workspace settings
+.vscode/
+
+# Test and coverage output
+[Tt]est[Rr]esult*/
+[Cc]overage[Rr]esult*/
+coverage/
+*.coverage
+*.coveragexml
+
+# NuGet packages and publish artifacts
+*.nupkg
+*.snupkg
+*.symbols.nupkg
+publish/
+
+# Logs and diagnostics
+[Ll]ogs/
+*.log
+*.tlog
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# Docker local overrides
+docker-compose.override.yml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini

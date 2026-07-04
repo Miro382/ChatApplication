@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChatApp/ChatApp.csproj" />
+  <Project Path="ChatApp.Server/ChatApp.Server.csproj" />
+</Solution>
